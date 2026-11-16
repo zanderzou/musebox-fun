@@ -143,6 +143,85 @@
       ],
       "notBefore": "2026-11-07T03:37:46.013Z",
       "scheduleNote": "Keep approximately weekly spacing after the previous effective publication; original planned releaseAt retained."
+    },
+    {
+      "order": 6,
+      "slug": "musebox-extend-clip-check-the-join",
+      "title": "Check the Join Before Extending a Musebox Clip",
+      "readerQuestion": "How do I plan a Musebox extension so two clips look like one action?",
+      "releaseAt": "2026-11-17T09:00:00.000Z",
+      "notBefore": "2026-11-17T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "aed11d8f7bf7224b28a9b0583be8a69d2a360f21c723cf7d0beff8d31462e325",
+      "wordCount": 153,
+      "editorialIntent": "Freeze the first clip's last clear frame and check whether the extension preserves the visible action.",
+      "sources": [
+        [
+          "Musebox official creation guide",
+          "https://musebox.ai/guide"
+        ],
+        [
+          "Musebox official video generator overview",
+          "https://musebox.ai/ai-video-generator/"
+        ],
+        [
+          "Adobe Firefly image-to-video workflow",
+          "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html"
+        ]
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "musebox-choose-one-motion-template",
+      "title": "Choose a Musebox Template by the Motion You Need",
+      "readerQuestion": "How do I choose an animation template for one original Musebox shot?",
+      "releaseAt": "2026-11-24T09:00:00.000Z",
+      "notBefore": "2026-11-24T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "f32f32c06c8794933dae7391e4ee7e619a81f24d1d8e5a1dfa1a25269c8c7296",
+      "wordCount": 149,
+      "editorialIntent": "Read the preview for direction and framing, then match it to an original fully clothed still.",
+      "sources": [
+        [
+          "Musebox official creation guide",
+          "https://musebox.ai/guide"
+        ],
+        [
+          "Adobe Firefly image-to-video workflow",
+          "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html"
+        ]
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "musebox-soundtrack-timing-after-visual-cut",
+      "title": "Time a Musebox Soundtrack After Choosing the Visual Cut",
+      "readerQuestion": "How can I check whether a soundtrack suits a short Musebox clip?",
+      "releaseAt": "2026-12-01T09:00:00.000Z",
+      "notBefore": "2026-12-01T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-16",
+      "reviewedSha256": "f1bf69e9b96d8ecb2aaa86c92f7f2e119a17a50a2f1f9a96799206928d7aca3b",
+      "wordCount": 145,
+      "editorialIntent": "Preview the finished motion before deciding where an authorized soundtrack begins or ends.",
+      "sources": [
+        [
+          "Musebox official creation guide",
+          "https://musebox.ai/guide"
+        ],
+        [
+          "Musebox official video generator overview",
+          "https://musebox.ai/ai-video-generator/"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

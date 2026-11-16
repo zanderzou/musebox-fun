@@ -1,0 +1,38 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-soundtrack-timing-after-visual-cut",
+  "order": 8,
+  "reviewedAt": "2026-11-16T11:40:48.040Z",
+  "factsCheckedAt": "2026-11-16T11:40:21Z",
+  "contentSha256": "f1bf69e9b96d8ecb2aaa86c92f7f2e119a17a50a2f1f9a96799206928d7aca3b",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-01T09:00:00.000Z",
+  "readerQuestion": "How can I check whether a soundtrack suits a short Musebox clip?",
+  "applicableClaims": [
+    {
+      "name": "Musebox official creation guide",
+      "url": "https://musebox.ai/guide",
+      "note": "Describes template-driven image animation, extension, output collection and soundtrack features."
+    },
+    {
+      "name": "Musebox official video generator overview",
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Describes video generation inputs and extension. Specific performance, resolution and costs are omitted."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-soundtrack-timing-after-visual-cut.png",
+    "sha256": "19446254d36b334bb7e7405b3bd0223271019e74c83f53ac9c3f9c8b15ba8c21",
+    "type": "Original editorial diagram",
+    "alt": "Choose the finished visual cut. Mark when the action changes. Listen for one clear audio cue."
+  },
+  "editorialReview": {
+    "readerAction": "Preview the finished motion before deciding where an authorized soundtrack begins or ends.",
+    "wordCount": 145,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

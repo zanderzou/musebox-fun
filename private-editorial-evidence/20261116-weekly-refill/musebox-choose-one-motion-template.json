@@ -1,0 +1,38 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-choose-one-motion-template",
+  "order": 7,
+  "reviewedAt": "2026-11-16T11:40:48.040Z",
+  "factsCheckedAt": "2026-11-16T11:40:21Z",
+  "contentSha256": "f32f32c06c8794933dae7391e4ee7e619a81f24d1d8e5a1dfa1a25269c8c7296",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-11-24T09:00:00.000Z",
+  "readerQuestion": "How do I choose an animation template for one original Musebox shot?",
+  "applicableClaims": [
+    {
+      "name": "Musebox official creation guide",
+      "url": "https://musebox.ai/guide",
+      "note": "Describes template-driven image animation, extension, output collection and soundtrack features."
+    },
+    {
+      "name": "Adobe Firefly image-to-video workflow",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html",
+      "note": "Documents beginning and optional ending frames, motion input and output options. Used for general production principles."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-choose-one-motion-template.png",
+    "sha256": "67d8bedd8479c0c8058d01c040a024770c6c5b3dff96fae866b2e7bb6ed8e965",
+    "type": "Original editorial diagram",
+    "alt": "Name one visible movement. Read the template's example. Leave room inside the frame."
+  },
+  "editorialReview": {
+    "readerAction": "Read the preview for direction and framing, then match it to an original fully clothed still.",
+    "wordCount": 149,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-extend-clip-check-the-join",
+  "order": 6,
+  "reviewedAt": "2026-11-16T11:40:48.040Z",
+  "factsCheckedAt": "2026-11-16T11:40:21Z",
+  "contentSha256": "aed11d8f7bf7224b28a9b0583be8a69d2a360f21c723cf7d0beff8d31462e325",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-11-17T09:00:00.000Z",
+  "readerQuestion": "How do I plan a Musebox extension so two clips look like one action?",
+  "applicableClaims": [
+    {
+      "name": "Musebox official creation guide",
+      "url": "https://musebox.ai/guide",
+      "note": "Describes template-driven image animation, extension, output collection and soundtrack features."
+    },
+    {
+      "name": "Musebox official video generator overview",
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Describes video generation inputs and extension. Specific performance, resolution and costs are omitted."
+    },
+    {
+      "name": "Adobe Firefly image-to-video workflow",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html",
+      "note": "Documents beginning and optional ending frames, motion input and output options. Used for general production principles."
+    }
+  ],
+  "exampleType": "Original illustrative workflow",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-16-weekly-refill/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-extend-clip-check-the-join.png",
+    "sha256": "c9d5b6b7ac5142479fe7e4563629f52117cf315777b4244891ac5c144646ad56",
+    "type": "Original editorial diagram",
+    "alt": "Pause on a clear ending frame. Write one next movement. Check the first frame of the extension."
+  },
+  "editorialReview": {
+    "readerAction": "Freeze the first clip's last clear frame and check whether the extension preserves the visible action.",
+    "wordCount": 153,
+    "factBasis": "Primary sources and an explicitly fictional example. No product operation is claimed.",
+    "sourceLinksKeptInPrivateEvidence": true,
+    "productionReview": "The compiled Worker, all release boundaries and formal site are checked separately."
+  }
+}

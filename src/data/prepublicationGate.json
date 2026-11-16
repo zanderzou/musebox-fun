@@ -191,6 +191,181 @@
         }
       ],
       "certificateDigest": "54db5ed5fbf45a7f8c91c6194b16ae50789951855f7dafed7328a205d5bc3e7e"
+    },
+    "musebox-extend-clip-check-the-join": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-extend-clip-check-the-join",
+      "order": 6,
+      "releaseAt": "2026-11-17T09:00:00.000Z",
+      "activationAt": "2026-11-17T09:00:00.000Z",
+      "contentSha256": "aed11d8f7bf7224b28a9b0583be8a69d2a360f21c723cf7d0beff8d31462e325",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:40:48.040Z",
+      "factsCheckedAt": "2026-11-16T11:40:21Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox official creation guide",
+          "url": "https://musebox.ai/guide",
+          "note": "Describes template-driven image animation, extension, output collection and soundtrack features.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-extend-clip-check-the-join.json",
+              "sha256": "503fe0aef9c57218105d547e7b1d49c82672991f8cedcf4e774c9b51d9b1b1ce"
+            }
+          ]
+        },
+        {
+          "name": "Musebox official video generator overview",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "note": "Describes video generation inputs and extension. Specific performance, resolution and costs are omitted.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-extend-clip-check-the-join.json",
+              "sha256": "503fe0aef9c57218105d547e7b1d49c82672991f8cedcf4e774c9b51d9b1b1ce"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Firefly image-to-video workflow",
+          "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html",
+          "note": "Documents beginning and optional ending frames, motion input and output options. Used for general production principles.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-extend-clip-check-the-join.json",
+              "sha256": "503fe0aef9c57218105d547e7b1d49c82672991f8cedcf4e774c9b51d9b1b1ce"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "a4453770b37f8b8214450a39ccde4dbb8576acfa3c844b791e261e287529d630"
+    },
+    "musebox-choose-one-motion-template": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-choose-one-motion-template",
+      "order": 7,
+      "releaseAt": "2026-11-24T09:00:00.000Z",
+      "activationAt": "2026-11-24T09:00:00.000Z",
+      "contentSha256": "f32f32c06c8794933dae7391e4ee7e619a81f24d1d8e5a1dfa1a25269c8c7296",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:40:48.040Z",
+      "factsCheckedAt": "2026-11-16T11:40:21Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox official creation guide",
+          "url": "https://musebox.ai/guide",
+          "note": "Describes template-driven image animation, extension, output collection and soundtrack features.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-choose-one-motion-template.json",
+              "sha256": "309bb99fef9aee22a261157028ba2e10dca13828743e3926c94a47f8fb5b8f88"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Firefly image-to-video workflow",
+          "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-images.html",
+          "note": "Documents beginning and optional ending frames, motion input and output options. Used for general production principles.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-choose-one-motion-template.json",
+              "sha256": "309bb99fef9aee22a261157028ba2e10dca13828743e3926c94a47f8fb5b8f88"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "9989a1528bf1e611f5db2045c47e4007e39545ff223bf158b6b27f7220943438"
+    },
+    "musebox-soundtrack-timing-after-visual-cut": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-soundtrack-timing-after-visual-cut",
+      "order": 8,
+      "releaseAt": "2026-12-01T09:00:00.000Z",
+      "activationAt": "2026-12-01T09:00:00.000Z",
+      "contentSha256": "f1bf69e9b96d8ecb2aaa86c92f7f2e119a17a50a2f1f9a96799206928d7aca3b",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-16T11:40:48.040Z",
+      "factsCheckedAt": "2026-11-16T11:40:21Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Primary sources and an explicitly fictional example. No product operation is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox official creation guide",
+          "url": "https://musebox.ai/guide",
+          "note": "Describes template-driven image animation, extension, output collection and soundtrack features.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-soundtrack-timing-after-visual-cut.json",
+              "sha256": "90507ed3027283ab2b055915ec75716c26ae94af600ccfd8b3ecd9714ee0e0e6"
+            }
+          ]
+        },
+        {
+          "name": "Musebox official video generator overview",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "note": "Describes video generation inputs and extension. Specific performance, resolution and costs are omitted.",
+          "checkedAt": "2026-11-16T11:40:21Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261116-weekly-refill/musebox-soundtrack-timing-after-visual-cut.json",
+              "sha256": "90507ed3027283ab2b055915ec75716c26ae94af600ccfd8b3ecd9714ee0e0e6"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "7c7c3dcee6fc14b799dea01ffbcd7c5902a2f339efe8d5342789e548be45c65a"
     }
   }
 }
