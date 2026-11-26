@@ -1,0 +1,53 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-image-anchor-or-new-text-scene",
+  "order": 9,
+  "reviewedAt": "2026-11-26T10:33:02.573Z",
+  "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+  "contentSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-08T09:00:00.000Z",
+  "readerQuestion": "Should I start from an existing image when the character and composition already matter?",
+  "applicableClaims": [
+    {
+      "name": "Musebox AI video generator overview",
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Read image versus text starting routes, preview/download flow. One-minute versus two-minute marketing differs from guide; no speed, free allowance, ownership or quality guarantee quoted.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view4"
+    },
+    {
+      "name": "Musebox guide page",
+      "url": "https://musebox.ai/guide",
+      "note": "Read image-to-video core and separate text-to-image, extension and soundtrack descriptions. Current guide URL renders short overview rather than a detailed control manual; no undocumented crop controls assumed.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view3"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-image-anchor-or-new-text-scene.webp",
+    "sha256": "87f63f767a00790367969720cfbd40fff9c104a274009a679085f53fa312f11e",
+    "originalPngSha256": "83cd1d74cb9938c03afe9860d01625f77261dc28138784c9e154533b813116cf",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An editorial concept pairs a small botanical idea card with a larger fictional adult conservatory scene and a matching still-image print.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source.",
+    "wordCount": 368,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Should I start from an existing image when the character and composition already matter?",
+      "independentValue": "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source.",
+      "image": "An editorial concept pairs a small botanical idea card with a larger fictional adult conservatory scene and a matching still-image print.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

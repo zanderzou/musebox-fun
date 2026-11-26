@@ -222,6 +222,60 @@
           "https://musebox.ai/ai-video-generator/"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "musebox-image-anchor-or-new-text-scene",
+      "title": "Musebox Starting Point: A Specific Image or a New Scene?",
+      "readerQuestion": "Should I start from an existing image when the character and composition already matter?",
+      "releaseAt": "2026-12-08T09:00:00.000Z",
+      "notBefore": "2026-12-08T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+      "wordCount": 368,
+      "editorialIntent": "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source.",
+      "sources": [
+        [
+          "Musebox AI video generator overview",
+          "https://musebox.ai/ai-video-generator/"
+        ],
+        [
+          "Musebox guide page",
+          "https://musebox.ai/guide"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "musebox-vertical-delivery-crop-keep-action-visible",
+      "title": "A Vertical Musebox Delivery Copy: Keep the Whole Action Visible",
+      "readerQuestion": "How do I prepare a landscape clip for a vertical placement without losing the face or prop?",
+      "releaseAt": "2026-12-15T09:00:00.000Z",
+      "notBefore": "2026-12-15T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "d0c51bb47083bf8dd66241f6c435fb4dbaa1553e1eacc7abb2b2a46ac08bcba9",
+      "wordCount": 361,
+      "editorialIntent": "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy.",
+      "sources": [
+        [
+          "Musebox guide page",
+          "https://musebox.ai/guide"
+        ],
+        [
+          "Adobe Express Help: crop videos",
+          "https://helpx.adobe.com/express/web/video-creation-and-editing/edit-videos/crop-videos.html"
+        ],
+        [
+          "Adobe Media Encoder Help: export settings",
+          "https://helpx.adobe.com/media-encoder/desktop/encoding-and-exporting/export-settings-reference.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

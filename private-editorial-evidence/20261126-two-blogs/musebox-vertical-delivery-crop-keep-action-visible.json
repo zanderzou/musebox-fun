@@ -1,0 +1,60 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-vertical-delivery-crop-keep-action-visible",
+  "order": 10,
+  "reviewedAt": "2026-11-26T10:33:02.573Z",
+  "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+  "contentSha256": "d0c51bb47083bf8dd66241f6c435fb4dbaa1553e1eacc7abb2b2a46ac08bcba9",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-15T09:00:00.000Z",
+  "readerQuestion": "How do I prepare a landscape clip for a vertical placement without losing the face or prop?",
+  "applicableClaims": [
+    {
+      "name": "Musebox guide page",
+      "url": "https://musebox.ai/guide",
+      "note": "Read image-to-video core and separate text-to-image, extension and soundtrack descriptions. Current guide URL renders short overview rather than a detailed control manual; no undocumented crop controls assumed.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view3"
+    },
+    {
+      "name": "Adobe Express Help: crop videos",
+      "url": "https://helpx.adobe.com/express/web/video-creation-and-editing/edit-videos/crop-videos.html",
+      "note": "Read April 24 current Crop video aspect ratio/Freeform and download flow. External-editor example, not a Musebox-native control or actual edit.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1148view0;turn1149view1"
+    },
+    {
+      "name": "Adobe Media Encoder Help: export settings",
+      "url": "https://helpx.adobe.com/media-encoder/desktop/encoding-and-exporting/export-settings-reference.html",
+      "note": "Read fit versus fill versus stretch differences and full-clip fixed crop position limitation. No dynamic follow behavior invented.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1148view1;turn1149view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-vertical-delivery-crop-keep-action-visible.webp",
+    "sha256": "a288d47cb2ea36a4e10616d09489101093a023bc7c75718cd638b5d42a410dca",
+    "originalPngSha256": "fb04297d2c66c7875f3074388ddc98bbfee81432e7f513587d01bc15f70566ba",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional beach scene has a central gold portrait-frame guide around the full figure and a closed coral parasol.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy.",
+    "wordCount": 361,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I prepare a landscape clip for a vertical placement without losing the face or prop?",
+      "independentValue": "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy.",
+      "image": "An original adult fictional beach scene has a central gold portrait-frame guide around the full figure and a closed coral parasol.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

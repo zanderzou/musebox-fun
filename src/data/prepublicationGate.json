@@ -366,6 +366,137 @@
       ],
       "observations": [],
       "certificateDigest": "7c7c3dcee6fc14b799dea01ffbcd7c5902a2f339efe8d5342789e548be45c65a"
+    },
+    "musebox-image-anchor-or-new-text-scene": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-image-anchor-or-new-text-scene",
+      "order": 9,
+      "releaseAt": "2026-12-08T09:00:00.000Z",
+      "activationAt": "2026-12-08T09:00:00.000Z",
+      "contentSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T10:33:02.573Z",
+      "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox AI video generator overview",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "note": "Read image versus text starting routes, preview/download flow. One-minute versus two-minute marketing differs from guide; no speed, free allowance, ownership or quality guarantee quoted.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view4",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/musebox-image-anchor-or-new-text-scene.json",
+              "sha256": "8531ae067c7054bbc43d6337ae9de4ed5bbff5be94859b7f5a8eecd340f44a5d"
+            }
+          ]
+        },
+        {
+          "name": "Musebox guide page",
+          "url": "https://musebox.ai/guide",
+          "note": "Read image-to-video core and separate text-to-image, extension and soundtrack descriptions. Current guide URL renders short overview rather than a detailed control manual; no undocumented crop controls assumed.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view3",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/musebox-image-anchor-or-new-text-scene.json",
+              "sha256": "8531ae067c7054bbc43d6337ae9de4ed5bbff5be94859b7f5a8eecd340f44a5d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "93a117c75d4971d4fa5eaf1810dd21ae1f874b173c506da6f1e50c2de0d99b54"
+    },
+    "musebox-vertical-delivery-crop-keep-action-visible": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-vertical-delivery-crop-keep-action-visible",
+      "order": 10,
+      "releaseAt": "2026-12-15T09:00:00.000Z",
+      "activationAt": "2026-12-15T09:00:00.000Z",
+      "contentSha256": "d0c51bb47083bf8dd66241f6c435fb4dbaa1553e1eacc7abb2b2a46ac08bcba9",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T10:33:02.573Z",
+      "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox guide page",
+          "url": "https://musebox.ai/guide",
+          "note": "Read image-to-video core and separate text-to-image, extension and soundtrack descriptions. Current guide URL renders short overview rather than a detailed control manual; no undocumented crop controls assumed.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view3",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
+              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Express Help: crop videos",
+          "url": "https://helpx.adobe.com/express/web/video-creation-and-editing/edit-videos/crop-videos.html",
+          "note": "Read April 24 current Crop video aspect ratio/Freeform and download flow. External-editor example, not a Musebox-native control or actual edit.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1148view0;turn1149view1",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
+              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Media Encoder Help: export settings",
+          "url": "https://helpx.adobe.com/media-encoder/desktop/encoding-and-exporting/export-settings-reference.html",
+          "note": "Read fit versus fill versus stretch differences and full-clip fixed crop position limitation. No dynamic follow behavior invented.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1148view1;turn1149view0",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
+              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "bc65e628d12812393a3b5c7b706eb66e1122b2ba5affc41881e91338a0c615dc"
     }
   }
 }
