@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T10:33:02.573Z",
   "factsCheckedAt": "2026-11-26T10:33:02.573Z",
-  "contentSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+  "contentSha256": "b0b8c4c292f88861b11cf2775b7f618cc6190e6d931300a2647201575c125b90",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-08T09:00:00.000Z",
   "readerQuestion": "Should I start from an existing image when the character and composition already matter?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:10:10.738Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+    "previousCertificateDigest": "93a117c75d4971d4fa5eaf1810dd21ae1f874b173c506da6f1e50c2de0d99b54",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

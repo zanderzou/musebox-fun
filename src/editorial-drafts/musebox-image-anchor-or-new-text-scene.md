@@ -2,7 +2,7 @@
 title: "Musebox Starting Point: A Specific Image or a New Scene?"
 description: "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source."
 publishDate: "2026-12-08"
-updatedDate: "2026-12-08"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source."

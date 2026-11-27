@@ -1,0 +1,53 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-cutaway-before-a-screen-direction-change",
+  "order": 12,
+  "reviewedAt": "2026-11-27T01:09:56.409Z",
+  "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+  "contentSha256": "7a1784a102dda3da939d2d03b655aa1b6115c50ba0c91c73507ed7b0b5688530",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-29T09:00:00.000Z",
+  "readerQuestion": "How can a short cutaway make two shots with opposite screen direction easier to follow?",
+  "applicableClaims": [
+    {
+      "name": "Musebox public AI video generator overview",
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Opened the official page and read the downloadable image/text-to-video description and qualifying Extend information. No exact model eligibility, clip length or seam quality guaranteed.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1205search4;turn1222view5"
+    },
+    {
+      "name": "Adobe on screen direction and continuity editing",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "note": "Opened Adobe guidance on spatial orientation, eyeline and matching action across a cut. Scenic example composed for the article; no software or rendering result.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1225view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-cutaway-before-a-screen-direction-change.webp",
+    "sha256": "fbdec16428e24761837b259d9e15a86d4a24dee486d90c86cc085d7a961f8b04",
+    "originalPngSha256": "0f4946969dbc052738825ca41148216ef4d37d28ff086a71e0cc341197b0e388",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "A fictional adult walks on a terrace in two outer shots separated by a close view of a yellow flower.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Place an object shot with no strong left or right movement before re-establishing the subject and destination in the next shot.",
+    "wordCount": 245,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can a short cutaway make two shots with opposite screen direction easier to follow?",
+      "independentValue": "Place an object shot with no strong left or right movement before re-establishing the subject and destination in the next shot.",
+      "image": "A fictional adult walks on a terrace in two outer shots separated by a close view of a yellow flower.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-extension-find-the-first-broken-motion-frame",
+  "order": 11,
+  "reviewedAt": "2026-11-27T01:09:56.409Z",
+  "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+  "contentSha256": "40737fbe366e3088be8c2ace1bd7066e625a975d2d66b8a28ab05544dcab3ec3",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-22T09:00:00.000Z",
+  "readerQuestion": "How do I locate a motion jump that appears just after the join in an already-rendered Musebox clip?",
+  "applicableClaims": [
+    {
+      "name": "Musebox public AI video generator overview",
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Opened the official page and read the downloadable image/text-to-video description and qualifying Extend information. No exact model eligibility, clip length or seam quality guaranteed.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1205search4;turn1222view5"
+    },
+    {
+      "name": "Adobe Premiere Help on trimming around an edit",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/about-trim-mode.html",
+      "note": "Opened Adobe instructions for inspecting and adjusting individual frames on both sides of an edit. This is an external-editor example, distinct from Musebox generation controls.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1222view2"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/musebox.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-extension-find-the-first-broken-motion-frame.webp",
+    "sha256": "eec09920c53eecefa0185dbcefdfa4ba2df3c82cc5c2ece8223cb8d09bb7d93f",
+    "originalPngSha256": "986db97d4c4f125487dd1b1fb83f7a7abf14c088ea26e58ac807c64f30223989",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Two filmstrip panels showing a fictional adult in orange holding the same lantern at different heights and framings.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Inspect several frames across the seam and locate whether the object shifts at the join or later in the extended motion.",
+    "wordCount": 270,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I locate a motion jump that appears just after the join in an already-rendered Musebox clip?",
+      "independentValue": "Inspect several frames across the seam and locate whether the object shifts at the join or later in the extended motion.",
+      "image": "Two filmstrip panels showing a fictional adult in orange holding the same lantern at different heights and framings.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

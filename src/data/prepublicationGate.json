@@ -374,7 +374,7 @@
       "order": 9,
       "releaseAt": "2026-12-08T09:00:00.000Z",
       "activationAt": "2026-12-08T09:00:00.000Z",
-      "contentSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+      "contentSha256": "b0b8c4c292f88861b11cf2775b7f618cc6190e6d931300a2647201575c125b90",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -402,7 +402,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/musebox-image-anchor-or-new-text-scene.json",
-              "sha256": "8531ae067c7054bbc43d6337ae9de4ed5bbff5be94859b7f5a8eecd340f44a5d"
+              "sha256": "dce620b3d3743e4a2d0ffa3d497d15c34c7fa6e5d57d0966b4d5f9a3ff1230d5"
             }
           ]
         },
@@ -417,13 +417,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/musebox-image-anchor-or-new-text-scene.json",
-              "sha256": "8531ae067c7054bbc43d6337ae9de4ed5bbff5be94859b7f5a8eecd340f44a5d"
+              "sha256": "dce620b3d3743e4a2d0ffa3d497d15c34c7fa6e5d57d0966b4d5f9a3ff1230d5"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "93a117c75d4971d4fa5eaf1810dd21ae1f874b173c506da6f1e50c2de0d99b54"
+      "certificateDigest": "1915c0a297d8edfa6191caa2071d40f264443d7ef603713db912603f0dde87ab"
     },
     "musebox-vertical-delivery-crop-keep-action-visible": {
       "schemaVersion": 1,
@@ -432,7 +432,7 @@
       "order": 10,
       "releaseAt": "2026-12-15T09:00:00.000Z",
       "activationAt": "2026-12-15T09:00:00.000Z",
-      "contentSha256": "d0c51bb47083bf8dd66241f6c435fb4dbaa1553e1eacc7abb2b2a46ac08bcba9",
+      "contentSha256": "a854c25ed98ee11fce7afa41ba9490ca8e9e0028604284642fcf466d38c80d80",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -460,7 +460,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
-              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+              "sha256": "47b7933407c3c916b1f6747628141f2c07776dc1fa86e38dd09e6531b9ef4002"
             }
           ]
         },
@@ -475,7 +475,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
-              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+              "sha256": "47b7933407c3c916b1f6747628141f2c07776dc1fa86e38dd09e6531b9ef4002"
             }
           ]
         },
@@ -490,13 +490,129 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/musebox-vertical-delivery-crop-keep-action-visible.json",
-              "sha256": "003bc8706eb89f8fd3e9facfebe2f233abda0dbe7208a6e2758b3e63ff32a897"
+              "sha256": "47b7933407c3c916b1f6747628141f2c07776dc1fa86e38dd09e6531b9ef4002"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "bc65e628d12812393a3b5c7b706eb66e1122b2ba5affc41881e91338a0c615dc"
+      "certificateDigest": "0cde205081900b62091047424ae133368f05d1793969b7bc702372bff52b35d2"
+    },
+    "musebox-extension-find-the-first-broken-motion-frame": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-extension-find-the-first-broken-motion-frame",
+      "order": 11,
+      "releaseAt": "2026-12-22T09:00:00.000Z",
+      "activationAt": "2026-12-22T09:00:00.000Z",
+      "contentSha256": "40737fbe366e3088be8c2ace1bd7066e625a975d2d66b8a28ab05544dcab3ec3",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:09:56.409Z",
+      "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox public AI video generator overview",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "note": "Opened the official page and read the downloadable image/text-to-video description and qualifying Extend information. No exact model eligibility, clip length or seam quality guaranteed.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1205search4;turn1222view5",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/musebox-extension-find-the-first-broken-motion-frame.json",
+              "sha256": "9a1cc0a799cc8396d5596e26dcbdf3c312a8b666397819bebee4c3d3793ae5b0"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Premiere Help on trimming around an edit",
+          "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/about-trim-mode.html",
+          "note": "Opened Adobe instructions for inspecting and adjusting individual frames on both sides of an edit. This is an external-editor example, distinct from Musebox generation controls.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1222view2",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/musebox-extension-find-the-first-broken-motion-frame.json",
+              "sha256": "9a1cc0a799cc8396d5596e26dcbdf3c312a8b666397819bebee4c3d3793ae5b0"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2ef8c37f2c554afbe6655710ce0fcd0ea0c98968f064e2a0863ebcbc849659ca"
+    },
+    "musebox-cutaway-before-a-screen-direction-change": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-cutaway-before-a-screen-direction-change",
+      "order": 12,
+      "releaseAt": "2026-12-29T09:00:00.000Z",
+      "activationAt": "2026-12-29T09:00:00.000Z",
+      "contentSha256": "7a1784a102dda3da939d2d03b655aa1b6115c50ba0c91c73507ed7b0b5688530",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:09:56.409Z",
+      "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Musebox public AI video generator overview",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "note": "Opened the official page and read the downloadable image/text-to-video description and qualifying Extend information. No exact model eligibility, clip length or seam quality guaranteed.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1205search4;turn1222view5",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/musebox-cutaway-before-a-screen-direction-change.json",
+              "sha256": "cecd32b689a2206ee526a808a3a56aaf39ac65f3e31c6839a8b0d6ed622ddded"
+            }
+          ]
+        },
+        {
+          "name": "Adobe on screen direction and continuity editing",
+          "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+          "note": "Opened Adobe guidance on spatial orientation, eyeline and matching action across a cut. Scenic example composed for the article; no software or rendering result.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1225view0",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/musebox-cutaway-before-a-screen-direction-change.json",
+              "sha256": "cecd32b689a2206ee526a808a3a56aaf39ac65f3e31c6839a8b0d6ed622ddded"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "4a194bf29873d16ce0e266f1d444328df3e272fb7990fe03c9c4bf769537a2d1"
     }
   }
 }

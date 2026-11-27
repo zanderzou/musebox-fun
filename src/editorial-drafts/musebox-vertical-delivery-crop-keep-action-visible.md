@@ -2,7 +2,7 @@
 title: "A Vertical Musebox Delivery Copy: Keep the Whole Action Visible"
 description: "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy."
 publishDate: "2026-12-15"
-updatedDate: "2026-12-15"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy."

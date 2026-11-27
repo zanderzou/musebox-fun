@@ -234,7 +234,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "cd92b42b7e9e4c91217f9d27af6d452d410622c301c0cc221386365ad9ad5cf3",
+      "reviewedSha256": "b0b8c4c292f88861b11cf2775b7f618cc6190e6d931300a2647201575c125b90",
       "wordCount": 368,
       "editorialIntent": "Choose a starting route according to what must be preserved, inspect the available Musebox workflow and keep the first useful visual as a separate source.",
       "sources": [
@@ -259,7 +259,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "d0c51bb47083bf8dd66241f6c435fb4dbaa1553e1eacc7abb2b2a46ac08bcba9",
+      "reviewedSha256": "a854c25ed98ee11fce7afa41ba9490ca8e9e0028604284642fcf466d38c80d80",
       "wordCount": 361,
       "editorialIntent": "Separate fit, fill and crop, preview the full movement in the intended frame and keep the original clip before exporting a delivery copy.",
       "sources": [
@@ -274,6 +274,56 @@
         [
           "Adobe Media Encoder Help: export settings",
           "https://helpx.adobe.com/media-encoder/desktop/encoding-and-exporting/export-settings-reference.html"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "musebox-extension-find-the-first-broken-motion-frame",
+      "title": "Find the First Broken Motion Frame in a Musebox Extension",
+      "readerQuestion": "How do I locate a motion jump that appears just after the join in an already-rendered Musebox clip?",
+      "releaseAt": "2026-12-22T09:00:00.000Z",
+      "notBefore": "2026-12-22T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "40737fbe366e3088be8c2ace1bd7066e625a975d2d66b8a28ab05544dcab3ec3",
+      "wordCount": 270,
+      "editorialIntent": "Inspect several frames across the seam and locate whether the object shifts at the join or later in the extended motion.",
+      "sources": [
+        [
+          "Musebox public AI video generator overview",
+          "https://musebox.ai/ai-video-generator/"
+        ],
+        [
+          "Adobe Premiere Help on trimming around an edit",
+          "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/about-trim-mode.html"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "musebox-cutaway-before-a-screen-direction-change",
+      "title": "Use a Cutaway Before a Musebox Clip Changes Screen Direction",
+      "readerQuestion": "How can a short cutaway make two shots with opposite screen direction easier to follow?",
+      "releaseAt": "2026-12-29T09:00:00.000Z",
+      "notBefore": "2026-12-29T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "7a1784a102dda3da939d2d03b655aa1b6115c50ba0c91c73507ed7b0b5688530",
+      "wordCount": 245,
+      "editorialIntent": "Place an object shot with no strong left or right movement before re-establishing the subject and destination in the next shot.",
+      "sources": [
+        [
+          "Musebox public AI video generator overview",
+          "https://musebox.ai/ai-video-generator/"
+        ],
+        [
+          "Adobe on screen direction and continuity editing",
+          "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
         ]
       ]
     }
