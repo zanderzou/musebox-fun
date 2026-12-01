@@ -1,0 +1,61 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-match-cut-two-shots-shape",
+  "order": 13,
+  "releaseAt": "2027-01-05T09:00:00.000Z",
+  "reviewedAt": "2026-12-01T09:46:34.828Z",
+  "contentSha256": "e68cdca46db8ae710a3d3fb9c71e587322f90ff4a0971cc05f02728976bfb847",
+  "readerTask": "Plan a visual link between two short shots, then compare the outgoing and incoming frames before adding a transition.",
+  "sources": [
+    {
+      "url": "https://musebox.ai/ai-video-generator/",
+      "note": "Musebox describes its image- and text-based video workflows. No render was requested.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "musebox.ai — ai video generator"
+    },
+    {
+      "url": "https://www.adobe.com/creativecloud/video/discover/match-cut.html",
+      "note": "Adobe describes cutting on matching visual elements or actions to join scenes.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "adobe.com — match cut.html"
+    },
+    {
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "note": "Adobe outlines continuity editing and the viewer’s understanding of relationships between shots.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "adobe.com — what is continuity editing in film.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "musebox.fun",
+    "slug": "musebox-match-cut-two-shots-shape",
+    "guideSha256": "35b334e06ab521bf3d5199fcb1239cf4dd42cb68371c576f765869f464862245",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "The lampshade-to-moon straight cut supplies a specific match; a dissolve is correctly held out of the diagnostic.",
+    "checkedAt": "2026-12-01T09:08:45.851Z",
+    "sourceUrls": [
+      "https://musebox.ai/ai-video-generator/",
+      "https://www.adobe.com/creativecloud/video/discover/match-cut.html",
+      "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "musebox-extend-clip-check-the-join",
+      "musebox-soundtrack-timing-after-visual-cut",
+      "musebox-vs-capcut-captions-and-cuts"
+    ]
+  },
+  "illustration": {
+    "alt": "A circular desk lamp occupies the upper right in one shot and the moon takes its place in the next.",
+    "sha256": "44055220f05eee2f34756525a46568fa553b2469e0262f01464027b9f947ca0f",
+    "path": "public/assets/editorial-musebox-match-cut-two-shots-shape.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-9d09c990-2707-4873-b6de-d5b3fe519320.png",
+    "checkedAt": "2026-12-01T09:27:52.210699+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

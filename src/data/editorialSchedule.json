@@ -326,6 +326,35 @@
           "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "musebox-match-cut-two-shots-shape",
+      "title": "Musebox Match Cuts: Join Two Clips With a Shared Shape",
+      "readerQuestion": "Musebox Match Cuts: Join Two Clips With a Shared Shape",
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "notBefore": "2027-01-05T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "e68cdca46db8ae710a3d3fb9c71e587322f90ff4a0971cc05f02728976bfb847",
+      "wordCount": 220,
+      "editorialIntent": "Plan a visual link between two short shots, then compare the outgoing and incoming frames before adding a transition.",
+      "sources": [
+        [
+          "musebox.ai — ai video generator",
+          "https://musebox.ai/ai-video-generator/"
+        ],
+        [
+          "adobe.com — match cut.html",
+          "https://www.adobe.com/creativecloud/video/discover/match-cut.html"
+        ],
+        [
+          "adobe.com — what is continuity editing in film.html",
+          "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

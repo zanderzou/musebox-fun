@@ -613,6 +613,70 @@
       ],
       "observations": [],
       "certificateDigest": "4a194bf29873d16ce0e266f1d444328df3e272fb7990fe03c9c4bf769537a2d1"
+    },
+    "musebox-match-cut-two-shots-shape": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-match-cut-two-shots-shape",
+      "order": 13,
+      "releaseAt": "2027-01-05T09:00:00.000Z",
+      "activationAt": "2027-01-05T09:00:00.000Z",
+      "contentSha256": "e68cdca46db8ae710a3d3fb9c71e587322f90ff4a0971cc05f02728976bfb847",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:46:34.828Z",
+      "factsCheckedAt": "2026-12-01T09:46:34.828Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "musebox.ai — ai video generator",
+          "url": "https://musebox.ai/ai-video-generator/",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/musebox-match-cut-two-shots-shape.json",
+              "sha256": "ad22786ff82e3bd098f507c0f9d9cd946f54f97608f36f91045ba74dd4e2d54a"
+            }
+          ]
+        },
+        {
+          "name": "adobe.com — match cut.html",
+          "url": "https://www.adobe.com/creativecloud/video/discover/match-cut.html",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/musebox-match-cut-two-shots-shape.json",
+              "sha256": "ad22786ff82e3bd098f507c0f9d9cd946f54f97608f36f91045ba74dd4e2d54a"
+            }
+          ]
+        },
+        {
+          "name": "adobe.com — what is continuity editing in film.html",
+          "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/musebox-match-cut-two-shots-shape.json",
+              "sha256": "ad22786ff82e3bd098f507c0f9d9cd946f54f97608f36f91045ba74dd4e2d54a"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "c587de1cf435b68bc4fc1f90926a8988cc69a078d647d7ea27def0e3f478ab30"
     }
   }
 }
