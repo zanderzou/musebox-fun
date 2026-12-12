@@ -677,6 +677,73 @@
       ],
       "observations": [],
       "certificateDigest": "c587de1cf435b68bc4fc1f90926a8988cc69a078d647d7ea27def0e3f478ab30"
+    },
+    "musebox-clean-freeze-frame-for-an-end-card": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-clean-freeze-frame-for-an-end-card",
+      "order": 14,
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "activationAt": "2027-01-12T09:00:00.000Z",
+      "contentSha256": "98d764017d4d7e5b6031063537526b663bdb8d512c2882c9f1d9fed63ebf96f4",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:18:44.418Z",
+      "factsCheckedAt": "2026-12-12T03:18:44.418Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Freeze video frames in Premiere",
+          "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/freeze-a-video-frame-for-the-duration-of-a-clip.html",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Documents holding a specific source frame in a supported editor such as Adobe Premiere. Techniques do not establish a Musebox feature.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/musebox-clean-freeze-frame-for-an-end-card.json",
+              "sha256": "004fe5f4d38bf4c99ea27639184540f75b3d4fe6970344531c741b8de4b3428c"
+            }
+          ]
+        },
+        {
+          "name": "Freeze a clip in Premiere mobile",
+          "url": "https://helpx.adobe.com/premiere/mobile/playback-and-timing/freeze-a-clip.html",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Documents inspecting and selecting a frame in a supported mobile editor. Supports the optional still-image hold workflow.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/musebox-clean-freeze-frame-for-an-end-card.json",
+              "sha256": "004fe5f4d38bf4c99ea27639184540f75b3d4fe6970344531c741b8de4b3428c"
+            }
+          ]
+        },
+        {
+          "name": "Understanding Success Criterion 1.4.10: Reflow",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Supports checking readable presentation at narrow widths, cited as general context rather than a video end card compliance claim.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/musebox-clean-freeze-frame-for-an-end-card.json",
+              "sha256": "004fe5f4d38bf4c99ea27639184540f75b3d4fe6970344531c741b8de4b3428c"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "2ec3e61dd378624264f5c54856f77f8b65503c378a1dd6043ecaa5c160dac2ad"
     }
   }
 }

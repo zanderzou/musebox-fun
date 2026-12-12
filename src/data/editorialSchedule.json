@@ -355,6 +355,35 @@
           "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "musebox-clean-freeze-frame-for-an-end-card",
+      "title": "Make a Clean Freeze-Frame End Card From an AI Video",
+      "readerQuestion": "How do I choose and hold a useful final frame from an AI video so a short end card stays readable?",
+      "releaseAt": "2027-01-12T09:00:00.000Z",
+      "notBefore": "2027-01-12T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "98d764017d4d7e5b6031063537526b663bdb8d512c2882c9f1d9fed63ebf96f4",
+      "wordCount": 1045,
+      "editorialIntent": "Choose a deliberate final hold from a short generated video, leave room for a title, and verify the still, audio tail, and text in the exported file.",
+      "sources": [
+        [
+          "Freeze video frames in Premiere",
+          "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/freeze-a-video-frame-for-the-duration-of-a-clip.html"
+        ],
+        [
+          "Freeze a clip in Premiere mobile",
+          "https://helpx.adobe.com/premiere/mobile/playback-and-timing/freeze-a-clip.html"
+        ],
+        [
+          "Understanding Success Criterion 1.4.10: Reflow",
+          "https://www.w3.org/WAI/WCAG22/Understanding/reflow"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

@@ -1,0 +1,45 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-clean-freeze-frame-for-an-end-card",
+  "reviewedAt": "2026-12-12T03:18:44.418Z",
+  "releaseAt": "2027-01-12T09:00:00.000Z",
+  "contentSha256": "98d764017d4d7e5b6031063537526b663bdb8d512c2882c9f1d9fed63ebf96f4",
+  "bodyWords": 1045,
+  "sources": [
+    {
+      "name": "Freeze video frames in Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/freeze-a-video-frame-for-the-duration-of-a-clip.html",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Documents holding a specific source frame in a supported editor such as Adobe Premiere. Techniques do not establish a Musebox feature."
+    },
+    {
+      "name": "Freeze a clip in Premiere mobile",
+      "url": "https://helpx.adobe.com/premiere/mobile/playback-and-timing/freeze-a-clip.html",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Documents inspecting and selecting a frame in a supported mobile editor. Supports the optional still-image hold workflow."
+    },
+    {
+      "name": "Understanding Success Criterion 1.4.10: Reflow",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Supports checking readable presentation at narrow widths, cited as general context rather than a video end card compliance claim."
+    }
+  ],
+  "editorialReview": {
+    "intent": 5,
+    "facts": 4,
+    "originality": 5,
+    "image": 4,
+    "readability": 4,
+    "delivery": 4,
+    "notes": "Original end-card freeze art and independent visual/audio/readability evaluation. Explicitly an editing guide, not a Musebox feature assertion."
+  },
+  "readerTask": "How do I choose and hold a useful final frame from an AI video so a short end card stays readable?",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-clean-freeze-frame-for-an-end-card.webp",
+    "sha256": "1c3eacadcd8304d9f54246a93c94e7ca3c541cec973764b9f8fc14c242d46b35",
+    "alt": "A drawn editing timeline moves from action to a held frame with an editable end-card label",
+    "originalSha256": "064f140253bd9a36430594b2fdef12854dcb1c57f6f7893619fdd733b1352dae"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
