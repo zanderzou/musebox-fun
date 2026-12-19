@@ -744,6 +744,73 @@
       ],
       "observations": [],
       "certificateDigest": "2ec3e61dd378624264f5c54856f77f8b65503c378a1dd6043ecaa5c160dac2ad"
+    },
+    "musebox-j-cut-l-cut-sound-bridge": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-j-cut-l-cut-sound-bridge",
+      "order": 15,
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "activationAt": "2027-01-19T09:00:00.000Z",
+      "contentSha256": "d5efa3bcd1a47f70999e928034054d20f44a9ea638626e6e97173d95873666a5",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:58:20.456Z",
+      "factsCheckedAt": "2026-12-19T15:58:20.456Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "J cuts vs L cuts examples in video editing | Adobe",
+          "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html",
+          "checkedAt": "2026-12-19T15:58:08.949Z",
+          "supports": "Definitions of the two split edits and the timing of incoming and outgoing audio.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/musebox-j-cut-l-cut-sound-bridge.json",
+              "sha256": "6535e9091a9be6b6b8fdf3950a271e115b497d9fde3e285479621e51a873925d"
+            }
+          ]
+        },
+        {
+          "name": "FFmpeg Filters Documentation",
+          "url": "https://ffmpeg.org/ffmpeg-filters.html",
+          "checkedAt": "2026-12-19T15:14:59.959Z",
+          "supports": "Separate audio and video trimming, mixing and timestamp controls.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/musebox-j-cut-l-cut-sound-bridge.json",
+              "sha256": "6535e9091a9be6b6b8fdf3950a271e115b497d9fde3e285479621e51a873925d"
+            }
+          ]
+        },
+        {
+          "name": "ffprobe Documentation",
+          "url": "https://ffmpeg.org/ffprobe.html",
+          "checkedAt": "2026-12-19T15:15:00.446Z",
+          "supports": "Selecting and inspecting streams in a local media file.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/musebox-j-cut-l-cut-sound-bridge.json",
+              "sha256": "6535e9091a9be6b6b8fdf3950a271e115b497d9fde3e285479621e51a873925d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "845c75a71590cf2cc8372ddcdf1e0255c1d25559a0f56e599987f3b11cd558b2"
     }
   }
 }

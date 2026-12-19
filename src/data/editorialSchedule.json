@@ -384,6 +384,35 @@
           "https://www.w3.org/WAI/WCAG22/Understanding/reflow"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "musebox-j-cut-l-cut-sound-bridge",
+      "title": "Use a J Cut or an L Cut Between Two Musebox Shots",
+      "readerQuestion": "When should the next sound begin before a picture cut and when should the old sound continue afterward?",
+      "releaseAt": "2027-01-19T09:00:00.000Z",
+      "notBefore": "2027-01-19T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "d5efa3bcd1a47f70999e928034054d20f44a9ea638626e6e97173d95873666a5",
+      "wordCount": 1072,
+      "editorialIntent": "Bring a train whistle in before the picture changes or let a goodbye linger over the next shot. Plan a sound bridge in a local video editor.",
+      "sources": [
+        [
+          "J cuts vs L cuts examples in video editing | Adobe",
+          "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+        ],
+        [
+          "FFmpeg Filters Documentation",
+          "https://ffmpeg.org/ffmpeg-filters.html"
+        ],
+        [
+          "ffprobe Documentation",
+          "https://ffmpeg.org/ffprobe.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

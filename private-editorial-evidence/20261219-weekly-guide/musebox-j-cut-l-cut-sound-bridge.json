@@ -1,0 +1,41 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-j-cut-l-cut-sound-bridge",
+  "reviewedAt": "2026-12-19T15:58:20.456Z",
+  "releaseAt": "2027-01-19T09:00:00.000Z",
+  "contentSha256": "d5efa3bcd1a47f70999e928034054d20f44a9ea638626e6e97173d95873666a5",
+  "bodyWords": 1072,
+  "sources": [
+    {
+      "name": "J cuts vs L cuts examples in video editing | Adobe",
+      "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html",
+      "checkedAt": "2026-12-19T15:58:08.949Z",
+      "supports": "Definitions of the two split edits and the timing of incoming and outgoing audio."
+    },
+    {
+      "name": "FFmpeg Filters Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "checkedAt": "2026-12-19T15:14:59.959Z",
+      "supports": "Separate audio and video trimming, mixing and timestamp controls."
+    },
+    {
+      "name": "ffprobe Documentation",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "checkedAt": "2026-12-19T15:15:00.446Z",
+      "supports": "Selecting and inspecting streams in a local media file."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Original railway scene and timing exercise for an external editor. No assumption about generated audio or service editing controls.",
+    "wordCount": 1072
+  },
+  "readerTask": "When should the next sound begin before a picture cut and when should the old sound continue afterward?",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-j-cut-l-cut-sound-bridge.webp",
+    "sha256": "3573129b2807369a5961aac955989e671ebf2f96acd3223bd5094025c78c2451",
+    "alt": "A picture changes at six seconds while an incoming whistle can lead it or an outgoing goodbye can follow it.",
+    "originalSha256": "959128bb1333345aaba6f7a7a621aee664fac9d2c9c127ea03144dd4d9a61b6d"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
