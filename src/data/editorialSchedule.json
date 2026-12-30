@@ -413,6 +413,60 @@
           "https://ffmpeg.org/ffprobe.html"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "musebox-listener-reaction-edit",
+      "title": "Cut a Musebox Conversation Around the Person Listening",
+      "readerQuestion": "Where should a conversation switch from the speaker to the listener?",
+      "releaseAt": "2027-01-26T09:00:00.000Z",
+      "notBefore": "2027-01-26T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "18d4c56db1f2d97c0dcbfafcd713ce4a679c6a2edc9d03ee5378405fd85fc0c2",
+      "wordCount": 1052,
+      "editorialIntent": "Choose the moment to leave a speaker and show the listener. Compare three cuts of the same line and see how a small reaction can change the scene.",
+      "sources": [
+        [
+          "Adobe, Different types of shots and camera angles in film",
+          "https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles.html"
+        ],
+        [
+          "Adobe, Continuity editing in film",
+          "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+        ],
+        [
+          "Adobe, A guide to cutaway shots",
+          "https://www.adobe.com/uk/creativecloud/video/production/cinematography/camera-shots-and-angles/cut-away-shot.html"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "musebox-room-tone-audio-fade",
+      "title": "Keep a Quiet Room Audible at the End of a Musebox Clip",
+      "readerQuestion": "How do I keep the background audible when dialogue ends before the picture?",
+      "releaseAt": "2027-02-02T09:00:00.000Z",
+      "notBefore": "2027-02-02T09:00:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "87e7c29fe320b3e7bd559bd3ff9a17f55fd1c110bdd64e8ddaf578bf802f2d5c",
+      "wordCount": 1062,
+      "editorialIntent": "Use a short overlap to carry the sound of a room past a line of dialogue. Hear how to spot a dip, a swell or a repeated noise in the transition.",
+      "sources": [
+        [
+          "Audacity Manual, Fade and Crossfade",
+          "https://manual.audacityteam.org/man/fade_and_crossfade.html"
+        ],
+        [
+          "Audacity Manual, Crossfade Tracks",
+          "https://manual.audacityteam.org/man/crossfade_tracks.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

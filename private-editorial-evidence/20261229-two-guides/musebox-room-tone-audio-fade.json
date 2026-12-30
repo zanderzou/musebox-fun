@@ -1,0 +1,35 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-room-tone-audio-fade",
+  "reviewedAt": "2026-12-30T00:11:28.378Z",
+  "releaseAt": "2027-02-02T09:00:00.000Z",
+  "contentSha256": "87e7c29fe320b3e7bd559bd3ff9a17f55fd1c110bdd64e8ddaf578bf802f2d5c",
+  "bodyWords": 1062,
+  "sources": [
+    {
+      "name": "Audacity Manual, Fade and Crossfade",
+      "url": "https://manual.audacityteam.org/man/fade_and_crossfade.html",
+      "checkedAt": "2026-12-30T00:03:22.000Z",
+      "supports": "What an overlapping fade does and how fade shapes differ."
+    },
+    {
+      "name": "Audacity Manual, Crossfade Tracks",
+      "url": "https://manual.audacityteam.org/man/crossfade_tracks.html",
+      "checkedAt": "2026-12-30T00:03:22.000Z",
+      "supports": "Track order and selecting the overlap in the documented effect."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Separate local sound workflow. Documents Audacity track order and offers illustrative listening comparisons.",
+    "wordCount": 1062
+  },
+  "readerTask": "How do I keep the background audible when dialogue ends before the picture?",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-room-tone-audio-fade.webp",
+    "sha256": "de82be2894cbaf04a231287d13da39c0fac0fea228ad5d836c1900089aee9d33",
+    "alt": "The dialogue background fades down from 8.25 to 8.50 seconds as the room sample rises, then continues alone.",
+    "originalSha256": "a027232c288ebfc823fc1507095b1d78ba81a2707979d924f9a7e22dccae8746"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

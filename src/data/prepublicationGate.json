@@ -811,6 +811,127 @@
       ],
       "observations": [],
       "certificateDigest": "845c75a71590cf2cc8372ddcdf1e0255c1d25559a0f56e599987f3b11cd558b2"
+    },
+    "musebox-listener-reaction-edit": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-listener-reaction-edit",
+      "order": 16,
+      "releaseAt": "2027-01-26T09:00:00.000Z",
+      "activationAt": "2027-01-26T09:00:00.000Z",
+      "contentSha256": "18d4c56db1f2d97c0dcbfafcd713ce4a679c6a2edc9d03ee5378405fd85fc0c2",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:11:28.301Z",
+      "factsCheckedAt": "2026-12-30T00:11:28.301Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe, Different types of shots and camera angles in film",
+          "url": "https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles.html",
+          "checkedAt": "2026-12-30T00:03:22.000Z",
+          "supports": "Shot distance and point of view inform how a viewer reads a character.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/musebox-listener-reaction-edit.json",
+              "sha256": "8a50aea0758fba7da42f10c7154e954f0fd97389668f40d4ae4b564c235c05a6"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, Continuity editing in film",
+          "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+          "checkedAt": "2026-12-29T23:54:02.000Z",
+          "supports": "Maintaining spatial relationships and readable action across shots.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/musebox-listener-reaction-edit.json",
+              "sha256": "8a50aea0758fba7da42f10c7154e954f0fd97389668f40d4ae4b564c235c05a6"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, A guide to cutaway shots",
+          "url": "https://www.adobe.com/uk/creativecloud/video/production/cinematography/camera-shots-and-angles/cut-away-shot.html",
+          "checkedAt": "2026-12-29T23:54:02.000Z",
+          "supports": "Use of a secondary detail in the scene to redirect visual attention.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/musebox-listener-reaction-edit.json",
+              "sha256": "8a50aea0758fba7da42f10c7154e954f0fd97389668f40d4ae4b564c235c05a6"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "dbc22c8480a97b98588508cca75a3b9cffec6b6eed5a2a1a2b79aa996831ded4"
+    },
+    "musebox-room-tone-audio-fade": {
+      "schemaVersion": 1,
+      "domain": "musebox.fun",
+      "slug": "musebox-room-tone-audio-fade",
+      "order": 17,
+      "releaseAt": "2027-02-02T09:00:00.000Z",
+      "activationAt": "2027-02-02T09:00:00.000Z",
+      "contentSha256": "87e7c29fe320b3e7bd559bd3ff9a17f55fd1c110bdd64e8ddaf578bf802f2d5c",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:11:28.378Z",
+      "factsCheckedAt": "2026-12-30T00:11:28.378Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Audacity Manual, Fade and Crossfade",
+          "url": "https://manual.audacityteam.org/man/fade_and_crossfade.html",
+          "checkedAt": "2026-12-30T00:03:22.000Z",
+          "supports": "What an overlapping fade does and how fade shapes differ.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/musebox-room-tone-audio-fade.json",
+              "sha256": "f1c14dc6598da4bd99c1b08d36dead45e2defdcca1e5873b61bb2f9eb0427c5b"
+            }
+          ]
+        },
+        {
+          "name": "Audacity Manual, Crossfade Tracks",
+          "url": "https://manual.audacityteam.org/man/crossfade_tracks.html",
+          "checkedAt": "2026-12-30T00:03:22.000Z",
+          "supports": "Track order and selecting the overlap in the documented effect.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/musebox-room-tone-audio-fade.json",
+              "sha256": "f1c14dc6598da4bd99c1b08d36dead45e2defdcca1e5873b61bb2f9eb0427c5b"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "dc8f8bff3d31c7b0845812da6f8beb561124d5e40f4cbbed7173a980993608e5"
     }
   }
 }

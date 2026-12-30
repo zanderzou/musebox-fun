@@ -1,0 +1,41 @@
+{
+  "domain": "musebox.fun",
+  "slug": "musebox-listener-reaction-edit",
+  "reviewedAt": "2026-12-30T00:11:28.301Z",
+  "releaseAt": "2027-01-26T09:00:00.000Z",
+  "contentSha256": "18d4c56db1f2d97c0dcbfafcd713ce4a679c6a2edc9d03ee5378405fd85fc0c2",
+  "bodyWords": 1052,
+  "sources": [
+    {
+      "name": "Adobe, Different types of shots and camera angles in film",
+      "url": "https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles.html",
+      "checkedAt": "2026-12-30T00:03:22.000Z",
+      "supports": "Shot distance and point of view inform how a viewer reads a character."
+    },
+    {
+      "name": "Adobe, Continuity editing in film",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "checkedAt": "2026-12-29T23:54:02.000Z",
+      "supports": "Maintaining spatial relationships and readable action across shots."
+    },
+    {
+      "name": "Adobe, A guide to cutaway shots",
+      "url": "https://www.adobe.com/uk/creativecloud/video/production/cinematography/camera-shots-and-angles/cut-away-shot.html",
+      "checkedAt": "2026-12-29T23:54:02.000Z",
+      "supports": "Use of a secondary detail in the scene to redirect visual attention."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Uses a fictional return of a theater key to compare reaction timing in a local editor.",
+    "wordCount": 1052
+  },
+  "readerTask": "Where should a conversation switch from the speaker to the listener?",
+  "illustration": {
+    "path": "public/assets/editorial-musebox-listener-reaction-edit.webp",
+    "sha256": "a206780eedb095bce58e741bfb0308e1bc870a46e6c82a26fb33cfe8988b1ad6",
+    "alt": "Three alternative cut points move from speaker to listener before, on or after Friday.",
+    "originalSha256": "4e502a27726d9431882027f52426df636ea8053afe8f2ca69ab4678859384778"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
